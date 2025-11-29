@@ -1,0 +1,161 @@
+* {
+  margin: 0px;
+  padding: 0;
+  box-sizing: content-box; 
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color:#F3F4D3;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #244e00, #3b6e1d);
+  padding: 15px 50px;
+}
+
+.logo {
+  color: yellow;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links a.active-4 {
+  color: yellow;
+}
+
+main{
+     background:  #F3F4D3;
+}
+.all-about{
+    text-align: center;
+    padding-top: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.first-div{
+    display: flex;
+    padding-left: 60px;
+    margin-top: 90px;
+    
+
+
+}
+.angle{
+    display: flex;
+    position: relative;
+}
+.img-1{
+    margin-left:650px;
+    position: absolute;
+    z-index: 1;
+    bottom: 37px;
+    
+    
+
+}
+/* Rectangle 16 */
+.svg-1{
+    margin-left: 645px;
+    position: absolute;
+    top: 4px;
+
+    
+}
+
+.svg-2{
+    position: absolute;
+    margin-left:705px;
+    bottom: 93px;
+}
+.master{
+    margin-top: 60px;
+    text-align: center;
+}
+.second-angle{
+    margin: 50px 0 0 50px;
+    
+}
+.razapic-div{
+    display: flex;
+    margin-top: 40px;
+    position: relative;
+}
+.img-2{
+    margin-left: 750px;
+    position: absolute;
+    z-index: 1;
+    bottom: 5px;
+}
+.vg-1{
+    position: absolute;
+    left: 1055px;
+    bottom: 63px;
+    
+
+}
+.vg-2{
+    position: absolute;
+    left:1032px;
+    bottom:  -3px;
+
+}
+h4{
+    text-align: center;
+    margin-top: 80px;
+
+}
+.social{
+    margin-left: 38%;
+    margin-top: 30px;
+}
+.last-div{
+     background: #183114;
+     margin-top: 70px;
+}
+.dive{
+    padding-top: 30px;
+    margin-left: 50px;
+    color: rgba(252, 238, 33, 1);
+}
+
+.column{
+    display: flex;
+    padding-top: 15px;
+    color:  #DCDE9F;
+
+}
+.first-list{
+margin-left: 400px;
+}
+.second-list{
+margin-left: 150px;
+}
+.last-p{
+    margin-left: 50px;
+}
+
+
+.last-last{
+    display: flex;
+    color: #DCDE9F;
+    margin-left: 40px;
+    gap: 520px;
+  padding-bottom: 15px;
+}
